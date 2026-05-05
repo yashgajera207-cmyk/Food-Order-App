@@ -1,0 +1,117 @@
+/* GENERAL */
+.home {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* HERO */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-left h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero-left span {
+  color: #22c55e;
+}
+
+.hero-left p {
+  margin-bottom: 20px;
+  color: #6b7280;
+}
+
+.hero-left button {
+  padding: 14px 24px;
+  border-radius: 10px;
+  border: none;
+  background: #22c55e;
+  color: white;
+  cursor: pointer;
+}
+
+.hero-right img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+/* FEATURED */
+.featured {
+  margin-top: 60px;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* STEPS */
+.steps {
+  margin-top: 60px;
+}
+
+.steps-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.step {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.testimonial-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+/* APP */
+.app {
+  margin-top: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111827;
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.app button {
+  background: #22c55e;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: white;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 60px;
+  text-align: center;
+  color: #6b7280;
+}

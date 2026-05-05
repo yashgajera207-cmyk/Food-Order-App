@@ -1,0 +1,49 @@
+/* BASE */
+.toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  min-width: 260px;
+  max-width: 320px;
+
+  padding: 14px 18px;
+  border-radius: 12px;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+
+  transition: all 0.3s ease;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* SHOW */
+.toast.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* SUCCESS */
+.toast.success {
+  background: #22c55e;
+  color: white;
+}
+
+/* ERROR */
+.toast.error {
+  background: #ef4444;
+  color: white;
+}
+
+/* ICON */
+.toast .icon {
+  font-size: 16px;
+}
